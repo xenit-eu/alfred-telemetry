@@ -54,7 +54,7 @@ dependencies {
     alfrescoProvided "io.micrometer:micrometer-registry-prometheus:${micrometerVersion}"
 
     alfrescoProvided "commons-dbcp:commons-dbcp:1.4"
-    alfrescoProvided "org.apache.commons:commons-dbcp2:2.9.0"
+    alfrescoProvided "org.apache.commons:commons-dbcp2:2.14.0"
     alfrescoProvided "com.google.code.findbugs:jsr305:3.0.2"
 
     testImplementation "org.junit.jupiter:junit-jupiter-engine:${junitJupiterVersion}"
